@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTalk — Блог</title>
+  <link rel="stylesheet" href="css/core.css">
+  <link rel="stylesheet" href="css/topbar.css">
+  <link rel="stylesheet" href="css/blog.css">
+  <link rel="stylesheet" href="css/site-footer.css">
+</head>
+<body class="app-root">
+  <header class="topbar">
+    <div class="topbar__inner layout-wrap">
+      <a class="topbar__brand" href="index.html">
+        <img class="topbar__brand-mark" src="icons/logo.svg" alt="YouTalk">
+      </a>
+
+      <input class="topbar__menu-check sr-only" type="checkbox" id="menu-toggle">
+
+      <label class="topbar__menu-btn" for="menu-toggle" aria-label="Открыть меню">
+        <img class="topbar__menu-icon topbar__menu-icon--open" src="icons/burger.svg" alt="">
+      </label>
+
+      <nav class="topbar__menu">
+        <a class="topbar__menu-link" href="#">О нас</a>
+        <a class="topbar__menu-link" href="#">Тарифы</a>
+        <a class="topbar__menu-link" href="#">Для бизнеса</a>
+        <a class="topbar__menu-link" href="#">Психологам</a>
+        <a class="topbar__menu-link" href="#">Сертификат</a>
+        <div class="topbar__menu-group">
+          <a class="topbar__menu-link" href="#">Материалы</a>
+          <img class="topbar__menu-caret" src="icons/chevron-down.svg" alt="">
+        </div>
+        <a class="topbar__menu-link" href="#">FAQ</a>
+      </nav>
+
+      <button class="topbar__action cta cta--ghost" type="button">Подобрать психолога</button>
+    </div>
+  </header>
+
+  <main class="blog-main">
+    <div class="layout-wrap">
+      <section class="blog-main__intro">
+        <nav class="crumb-trail" aria-label="Хлебные крошки">
+          <ol class="crumb-trail__list">
+          <li class="crumb-trail__step">
+            <a class="crumb-trail__link" href="#">Главная</a>
+            <img class="crumb-trail__sep" src="icons/breadcrumb-arrow.svg" alt="">
+          </li>
+          <li class="crumb-trail__step">
+            <span class="crumb-trail__link crumb-trail__link--current">Блог</span>
+          </li>
+          </ol>
+        </nav>
+        <h1 class="title-hero">Блог</h1>
+      </section>
+
+      <section class="topic-filter">
+        <ul class="topic-filter__track">
+          <li>
+            <button class="topic-filter__chip" type="button">
+              <img class="topic-filter__emoji" src="icons/tag-smile.png" alt="">
+              Все
+            </button>
+          </li>
+          <li><button class="topic-filter__chip" type="button">Самооценка и самопринятие</button></li>
+          <li>
+            <button class="topic-filter__chip topic-filter__chip--active" type="button">
+              <img class="topic-filter__emoji" src="icons/tag-unicorn.png" alt="">
+              Self
+            </button>
+          </li>
+          <li><button class="topic-filter__chip" type="button">Чувства и эмоции</button></li>
+          <li><button class="topic-filter__chip" type="button">Тревога</button></li>
+          <li><button class="topic-filter__chip" type="button">Упражнения</button></li>
+          <li><button class="topic-filter__chip" type="button">Психология питания</button></li>
+          <li><button class="topic-filter__chip" type="button">Насилие</button></li>
+          <li><button class="topic-filter__chip" type="button">Личное здоровье</button></li>
+        </ul>
+      </section>
+
+      <section class="post-grid">
+        <ul class="post-grid__row post-grid__row--highlight">
+          <li>
+            <article class="post-card post-card--featured">
+              <div class="post-card__media">
+                <img class="post-card__image" src="images/card-burnout-featured.png" alt="Эмоциональное выгорание">
+                <div class="post-card__labels">
+                  <span class="post-card__tag">
+                    <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                    Самооценка и самопринятие
+                  </span>
+                  <span class="post-card__tag">
+                    <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                    Self
+                  </span>
+                </div>
+              </div>
+              <div class="post-card__body">
+                <h2 class="post-card__title">Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики</h2>
+                <p class="post-card__author">Автор: Лиза Файнтух</p>
+                <p class="post-card__excerpt">Изначально термин «эмоциональное профессиональной сфере и относился...</p>
+              </div>
+              <div class="post-card__meta">
+                <time class="post-card__date" datetime="2021-08-21">21.08.2021</time>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="post-card post-card--featured">
+              <div class="post-card__media">
+                <img class="post-card__image" src="images/card-anxiety-featured.png" alt="Как не утонуть в тревоге">
+                <div class="post-card__labels">
+                  <span class="post-card__tag">
+                    <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                    Self
+                  </span>
+                </div>
+                <a class="post-card__link" href="post.html" aria-label="Как не утонуть в тревоге и управлять своими страхами"></a>
+              </div>
+              <div class="post-card__body">
+                <h2 class="post-card__title">Как не утонуть в тревоге и управлять своими страхами</h2>
+                <p class="post-card__author">Автор: Екатерина Бельтюкова</p>
+                <p class="post-card__excerpt">Один из самых важных навыков, которые может дать работа с психотерапевтом - умение в разных ситуациях по-разному обходиться ...</p>
+              </div>
+              <div class="post-card__meta">
+                <time class="post-card__date" datetime="2021-08-11">11.08.2021</time>
+              </div>
+            </article>
+          </li>
+        </ul>
+
+        <div class="post-grid__backdrop">
+          <ul class="post-grid__row post-grid__row--compact">
+            <li>
+              <article class="post-card">
+                <div class="post-card__media">
+                  <img class="post-card__image" src="images/card-burnout.png" alt="Эмоциональное выгорание">
+                  <div class="post-card__labels">
+                    <span class="post-card__tag">
+                      <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                      Самооценка и самопринятие
+                    </span>
+                    <span class="post-card__tag">
+                      <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                      Психология питания
+                    </span>
+                  </div>
+                </div>
+                <div class="post-card__body">
+                  <h2 class="post-card__title">Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики</h2>
+                  <p class="post-card__author">Автор: Лиза Файнтух</p>
+                  <p class="post-card__excerpt">Изначально термин «эмоциональное профессиональной сфере и относился...</p>
+                </div>
+                <div class="post-card__meta">
+                  <time class="post-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="post-card">
+                <div class="post-card__media">
+                  <img class="post-card__image" src="images/card-anxiety.png" alt="Как не утонуть в тревоге">
+                  <div class="post-card__labels">
+                    <span class="post-card__tag">
+                      <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                      Self
+                    </span>
+                  </div>
+                </div>
+                <div class="post-card__body">
+                  <h2 class="post-card__title">Как не утонуть в тревоге и управлять своими страхами</h2>
+                  <p class="post-card__author">Автор: Екатерина Бельтюкова</p>
+                  <p class="post-card__excerpt">Один из самых важных навыков, которые может дать работа с психотерапевтом - умение в разных ситуациях по-разному обходиться ...</p>
+                </div>
+                <div class="post-card__meta">
+                  <time class="post-card__date" datetime="2021-08-11">11.08.2021</time>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="post-card">
+                <div class="post-card__media">
+                  <img class="post-card__image" src="images/card-emotions.png" alt="Как управлять своими эмоциями">
+                  <div class="post-card__labels">
+                    <span class="post-card__tag">
+                      <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                      Self
+                    </span>
+                  </div>
+                </div>
+                <div class="post-card__body">
+                  <h2 class="post-card__title">Как управлять своими эмоциями: 8 шагов</h2>
+                  <p class="post-card__author">Автор: Екатерина Бельтюкова</p>
+                  <p class="post-card__excerpt">Клиенты часто спрашивают, как КОНТРОЛИРОВАТЬ свои негативные эмоции. Пришло время об этом написать!</p>
+                </div>
+                <div class="post-card__meta">
+                  <time class="post-card__date" datetime="2021-08-07">07.08.2021</time>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <ul class="post-grid__row post-grid__row--compact">
+            <li>
+              <article class="post-card">
+                <div class="post-card__media">
+                  <img class="post-card__image" src="images/card-burnout-alt.png" alt="Эмоциональное выгорание">
+                  <div class="post-card__labels">
+                    <span class="post-card__tag">
+                      <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                      Self
+                    </span>
+                  </div>
+                </div>
+                <div class="post-card__body">
+                  <h2 class="post-card__title">Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики</h2>
+                  <p class="post-card__author">Автор: Лиза Файнтух под редакцией Екатерины Бельтюковой</p>
+                  <p class="post-card__excerpt">Изначально термин «эмоциональное я...</p>
+                </div>
+                <div class="post-card__meta">
+                  <time class="post-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="post-card">
+                <div class="post-card__media">
+                  <img class="post-card__image" src="images/card-anxiety-alt.png" alt="Как не утонуть в тревоге">
+                  <div class="post-card__labels">
+                    <span class="post-card__tag">
+                      <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                      Self
+                    </span>
+                  </div>
+                </div>
+                <div class="post-card__body">
+                  <h2 class="post-card__title">Как не утонуть в тревоге и управлять своими страхами</h2>
+                  <p class="post-card__author">Автор: Екатерина Бельтюкова</p>
+                  <p class="post-card__excerpt">Один из самых важных навыков, которые может дать работа с психотерапевтом - умение в разных ситуациях по-разному обходиться ...</p>
+                </div>
+                <div class="post-card__meta">
+                  <time class="post-card__date" datetime="2021-08-11">11.08.2021</time>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="post-card">
+                <div class="post-card__media">
+                  <img class="post-card__image" src="images/card-emotions.png" alt="Как управлять своими эмоциями">
+                  <div class="post-card__labels">
+                    <span class="post-card__tag">
+                      <img class="post-card__chip-icon" src="icons/tag-unicorn.png" alt="">
+                      Self
+                    </span>
+                  </div>
+                </div>
+                <div class="post-card__body">
+                  <h2 class="post-card__title">Как управлять своими эмоциями: 8 шагов</h2>
+                  <p class="post-card__author">Автор: Екатерина Бельтюкова</p>
+                  <p class="post-card__excerpt">Клиенты часто спрашивают, как КОНТРОЛИРОВАТЬ свои негативные эмоции. Пришло время об этом написать!</p>
+                </div>
+                <div class="post-card__meta">
+                  <time class="post-card__date" datetime="2021-08-07">07.08.2021</time>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+
+        <div class="post-grid__actions">
+          <button class="post-grid__load-more cta cta--fill" type="button">Ещё</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__main">
+      <div class="site-footer__inner layout-wrap">
+        <div class="site-footer__menus">
+          <nav class="site-footer__menu-block">
+            <ul class="site-footer__menu">
+              <li><a class="site-footer__menu-link" href="#">О нас</a></li>
+              <li><a class="site-footer__menu-link" href="#">Тарифы</a></li>
+              <li><a class="site-footer__menu-link" href="#">Для бизнеса</a></li>
+              <li><a class="site-footer__menu-link" href="#">Психологам</a></li>
+              <li><a class="site-footer__menu-link" href="#">FAQ</a></li>
+            </ul>
+          </nav>
+          <nav class="site-footer__menu-block">
+            <ul class="site-footer__menu">
+              <li><a class="site-footer__menu-link" href="index.html">Блог</a></li>
+              <li><a class="site-footer__menu-link" href="#">Вебинары</a></li>
+              <li><a class="site-footer__menu-link" href="#">Подскаст</a></li>
+              <li><a class="site-footer__menu-link" href="#">Сертификат</a></li>
+              <li><a class="site-footer__menu-link" href="#">Контакты</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <section class="site-footer__news">
+          <h2 class="site-footer__news-title">Одно письмо в неделю со свежими новостями и акциями</h2>
+          <form class="site-footer__signup" action="#" method="post">
+            <label class="sr-only" for="subscribe-email">Email</label>
+            <input class="site-footer__field" id="subscribe-email" type="email" placeholder="Ваш e-mail">
+            <button class="site-footer__send" type="submit" aria-label="Подписаться">
+              <svg class="site-footer__send-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M13 6L19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+          <p class="site-footer__disclaimer">Подписываясь, я соглашаюсь на обработку персональных данных в соответствии с ФЗ РФ № 152-ФЗ «О персональных данных», а также с Политикой конфиденциальности</p>
+        </section>
+
+        <div class="site-footer__aside">
+          <div class="site-footer__partners">
+            <img class="site-footer__partner-logo" src="icons/skolkovo-badge.svg" alt="">
+            <img class="site-footer__partner-text" src="icons/skolkovo-label.svg" alt="Участник">
+          </div>
+          <div class="site-footer__socials">
+            <a class="site-footer__social site-footer__social--vk" href="#" aria-label="ВКонтакте">
+              <img class="site-footer__social-icon" src="icons/vk.svg" alt="">
+            </a>
+            <a class="site-footer__social site-footer__social--telegram" href="#" aria-label="Telegram">
+              <img class="site-footer__social-icon" src="icons/telegram.svg" alt="">
+            </a>
+            <a class="site-footer__social site-footer__social--twitter" href="#" aria-label="Twitter">
+              <img class="site-footer__social-icon" src="icons/twitter.svg" alt="">
+            </a>
+            <a class="site-footer__social site-footer__social--zen" href="#" aria-label="Дзен">
+              <img class="site-footer__social-icon" src="icons/zen.svg" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__legal">
+      <div class="layout-wrap">
+        <div class="site-footer__legal-row">
+          <span class="site-footer__copy">©Youtalk, 2018 – 2022</span>
+          <a class="site-footer__legal-link" href="#">Юридические документы</a>
+          <a class="site-footer__legal-link" href="#">Способы оплаты</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
